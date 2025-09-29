@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Маруся Чурай — життя та творчість</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#fff8f3; --card:#ffffff; --accent:#8b2f2f; --muted:#6b6b6b; --glass: rgba(255,255,255,0.7);
+      --radius:14px; --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Arial,sans-serif;background:linear-gradient(180deg,#fff 0%,#fff8f3 100%);color:#222;margin:0;padding:0}
+    .container{max-width:var(--maxw);margin:28px auto;padding:20px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#c86b6b);display:grid;place-items:center;color:#fff;font-weight:700;font-family:Playfair Display,serif}
+    nav{display:flex;gap:12px}
+    nav a{padding:8px 12px;border-radius:10px;text-decoration:none;color:var(--accent);font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:24px;margin-top:22px;align-items:center}
+    .card{background:var(--card);border-radius:var(--radius);padding:20px;box-shadow:0 6px 24px rgba(20,20,20,0.06)}
+    .hero .intro h1{margin:0;font-family:Playfair Display,serif;font-size:34px;color:var(--accent)}
+    .intro p{color:var(--muted);line-height:1.5}
+    .portrait{width:100%;height:100%;border-radius:12px;overflow:hidden}
+    .portrait img{width:100%;height:100%;object-fit:cover;display:block}
+
+    /* grid for sections */
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:18px}
+    .full{grid-column:1/-1}
+    h2{font-family:Playfair Display,serif;color:var(--accent);margin-top:0}
+    ul.timeline{padding-left:18px;color:var(--muted)}
+
+    .works{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+    .work{padding:14px;border-radius:12px;background:linear-gradient(180deg,#fff,#fffefc);border:1px solid rgba(0,0,0,0.03)}
+    .work h3{margin:0 0 8px 0;font-size:16px}
+    .filters{display:flex;gap:8px;margin-bottom:10px}
+    .btn{padding:8px 10px;border-radius:10px;border:none;background:var(--glass);cursor:pointer}
+
+    footer{margin-top:28px;padding:16px;text-align:center;color:var(--muted)}
+
+    /* responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      nav{display:none}
+      .mobile-nav{display:flex}
+      .grid{grid-template-columns:1fr}
+    }
+
+    /* simple lightbox */
+    .lightbox{position:fixed;inset:0;background:rgba(0,0,0,0.6);display:none;place-items:center;padding:20px}
+    .lightbox img{max-width:90%;max-height:90%;border-radius:10px}
+    .show{display:grid}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">МЧ</div>
+        <div>
+          <div style="font-weight:700">Маруся Чурай</div>
+          <div style="font-size:13px;color:var(--muted)">українська народна поетеса (легенда)</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#bio">Про неї</a>
+        <a href="#works">Твори</a>
+        <a href="#timeline">Хроніка</a>
+      </nav>
+      <div class="mobile-nav">
+        <button class="btn" id="menuBtn">Меню</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="card intro">
+        <h1>Маруся Чурай — образ, пісня, легенда</h1>
+        <p>Маруся Чурай — постать української народної творчості: авторка багатьох пісень, що дійшли до наших днів у фольклорній пам’яті. Цей невеликий сайт знайомить з її життям, найвідомішими піснями та впливом на культуру.</p>
+        <p><strong>Що всередині:</strong> коротка біографія, добірка творів, хронологія подій, галерея й матеріали для вивчення.</p>
+        <p style="margin-top:12px"><a href="#works" class="btn">Переглянути твори</a></p>
+      </div>
+    </section>
+
+    <main>
+      <section id="bio" class="grid card">
+        <div>
+          <h2>Коротка біографія</h2>
+          <p>Існування Марусі Чурай має риси легенди й історії одночасно. За різними версіями, вона жила в XVII столітті і була відомою своєю музичною та поетичною творчістю. Багато пісень, приписуваних їй, передавалися усно й увійшли до народного репертуару.</p>
+          <p>Науковці сперечаються про авторство окремих творів, але культурний образ Марусі Чурай — символ народної жіночої творчості й болю за долю рідної землі.</p>
+        </div>
+        <div>
+          <h2>Цитата</h2>
+          <blockquote style="font-style:italic;color:var(--muted)">"Її пісні звучать як голос народу — прості, але глибокі."</blockquote>
+          <h2>Основні теми</h2>
+          <ul>
+            <li>Любов і трагедія</li>
+            <li>Боротьба й воля</li>
+            <li>Материнство і втрати</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="works" class="card full">
+        <h2>Вибрані твори й пісні</h2>
+        <div class="filters">
+          <button class="btn" data-filter="all">Всі</button>
+          <button class="btn" data-filter="love">Про кохання</button>
+          <button class="btn" data-filter="patriotic">Патріотичні</button>
+        </div>
+        <div class="works" id="worksList">
+          <article class="work" data-cat="love">
+            <h3>Пісня про кохання</h3>
+            <p>Тема розбитого серця і нездійсненного кохання — одна з найпоширеніших у фольклорі, приписаних Марусі.</p>
+          </article>
+          <article class="work" data-cat="patriotic">
+            <h3>Пісня про батьківщину</h3>
+            <p>Пісні про любов до краю й заклик до боротьби — ще одна важлива група творів.</p>
+          </article>
+          <article class="work" data-cat="love">
+            <h3>Колискова</h3>
+            <p>Ніжна пісня-колискова, що збереглася в народній пам'яті.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="timeline" class="card grid">
+        <div class="full">
+          <h2>Хронологія (орієнтовно)</h2>
+          <ul class="timeline">
+            <li>XVII ст. — припускають місце і час життя Марусі Чурай.</li>
+            <li>XIX ст. — збірники народних пісень починають фіксувати твори, приписувані Марусі.</li>
+            <li>XX–XXI ст. — сучасні дослідження, художні інтерпретації й вистави.</li>
+          </ul>
+        </div>
+      </section>
+
+      
+
+     
+    </main>
+
+    <footer class="card">
+      <div>© Сайт-прототип «Маруся Чурай». Створено для освітніх цілей. від Єфремова Кирила</div>
+    </footer>
+  </div>
+
+  <!-- простий lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-hidden="true">
+    <img src="" alt="">
+  </div>
+
+  <script>
+    // mobile menu simple demo
+    const menuBtn = document.getElementById('menuBtn');
+    menuBtn && menuBtn.addEventListener('click', ()=>{
+      alert('Навігація прихована у мобільному вигляді. Посилання у шапці доступні на великих екранах.');
+    });
+
+    // filter works
+    document.querySelectorAll('[data-filter]').forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        const f = btn.getAttribute('data-filter');
+        document.querySelectorAll('#worksList .work').forEach(w=>{
+          if(f==='all') w.style.display='block';
+          else w.style.display = w.getAttribute('data-cat')===f ? 'block' : 'none';
+        });
+      });
+    });
+
+    // lightbox
+    const lightbox = document.getElementById('lightbox');
+    document.querySelectorAll('.thumb').forEach(img=>{
+      img.addEventListener('click', e=>{
+        lightbox.querySelector('img').src = e.currentTarget.src;
+        lightbox.classList.add('show');
+        lightbox.setAttribute('aria-hidden','false');
+      });
+    });
+    lightbox.addEventListener('click', ()=>{
+      lightbox.classList.remove('show');
+      lightbox.setAttribute('aria-hidden','true');
+      lightbox.querySelector('img').src='';
+    });
+
+    // smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const target = document.querySelector(a.getAttribute('href'));
+        if(target) target.scrollIntoView({behavior:'smooth',block:'start'});
+      });
+    });
+  </script>
+</body>
+</html>
+
+
+
